@@ -1,0 +1,23 @@
+{
+  "name": "pf-on-loop",
+  "private": true,
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "dev": "npm run dev --workspace frontend",
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:all": "concurrently -k \"npm run dev:backend\" \"npm run dev\"",
+    "build": "npm run build --workspace frontend",
+    "start": "npm run start --workspace backend",
+    "compile": "hardhat compile",
+    "deploy:bsc-testnet": "hardhat run scripts/deploy.js --network bscTestnet"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.16",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0"
+  }
+}

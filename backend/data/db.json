@@ -1,0 +1,60 @@
+{
+  "tokens": [
+    {
+      "id": "TNpCiDHC",
+      "name": "Barcode",
+      "symbol": "BCD",
+      "description": "Description",
+      "imageUrl": "image here",
+      "creator": "0x003c215aa1894cc6691977b95c37f86369dbe130",
+      "tokenAddress": "0x1aE072f6E44bac2c89094D297484bfB4DDDe7878",
+      "curveAddress": "0x42057013a474Ed9AA91BAa001C60314C7E49F734",
+      "txHash": "0xd7b9d09827c41d4643e552d5946958aa5303fec7cf772e1a74d2bc3fdfeb9898",
+      "history": [
+        {
+          "price": 0.000001,
+          "amount": 0,
+          "side": "init",
+          "time": "2026-02-19T21:18:02.297Z"
+        },
+        {
+          "price": 0.000003,
+          "amount": 10000,
+          "side": "buy",
+          "time": "2026-02-19T21:22:15.534Z"
+        },
+        {
+          "price": 0.000009,
+          "amount": 30000,
+          "side": "buy",
+          "time": "2026-02-19T21:22:55.284Z"
+        },
+        {
+          "price": 0.000003,
+          "amount": 30000,
+          "side": "sell",
+          "time": "2026-02-19T21:24:30.950Z"
+        },
+        {
+          "price": 0.0000028,
+          "amount": 1000,
+          "side": "sell",
+          "time": "2026-02-19T21:26:30.687Z"
+        },
+        {
+          "price": 0.0000018,
+          "amount": 5000,
+          "side": "sell",
+          "time": "2026-02-19T21:26:48.400Z"
+        },
+        {
+          "price": 0.0000014,
+          "amount": 2000,
+          "side": "sell",
+          "time": "2026-02-19T21:27:13.116Z"
+        }
+      ],
+      "createdAt": "2026-02-19T21:18:01.234Z"
+    }
+  ]
+}
